@@ -11,11 +11,11 @@ import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeSuite;
 
 @CucumberOptions(
-        features = "/src/test/resources/login.feature", // Correct path to the feature file
-        glue = "/src/test/java/stepdefinitions/LoginSteps", // Path to step definitions
+        features = "src/test/resources/login.feature", // Correct path to the feature file
+        glue = "stepdefinitions.LoginSteps", // Path to step definitions
         plugin = {"pretty", "html:target/cucumber-reports"} // Generate HTML report
 )
-public class testRunner extends AbstractTestNGCucumberTests {
+public class TestRunner extends AbstractTestNGCucumberTests {
 
 
     @BeforeSuite
